@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""One-liner entry for the make.fun bounty "The Friday Ship Lie-Off".
+The entry is a single-line joke about "just this once", the lie that
+has only ever meant every Friday since March. This program writes it
+to /output/entry.txt.
+"""
 """The Friday Ship Lie-Off — make.fun entry v1.
 
 A Python program that writes ONE lie to /output/entry.txt.
